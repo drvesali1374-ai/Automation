@@ -1,0 +1,268 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "username": "admin",
+      "password": "admin",
+      "fullName": "مدیر سیستم",
+      "personnelCode": "10001",
+      "gender": "MALE",
+      "email": null,
+      "phone": null,
+      "position": "مدیر عامل",
+      "honorablePosition": null,
+      "unit": "مدیریت",
+      "directManagerId": null,
+      "profileImage": null,
+      "profileZoom": 1,
+      "profilePosX": 0,
+      "profilePosY": 0,
+      "role": "ADMIN",
+      "isFirstLogin": 0,
+      "lastVisit": "2026-05-31T08:58:33.524Z",
+      "signatures": "[]",
+      "createdAt": "2026-05-28T10:00:13.194Z"
+    },
+    {
+      "id": "user-002",
+      "username": "user1",
+      "password": "1234",
+      "fullName": "علی احمدی",
+      "personnelCode": "10002",
+      "gender": "MALE",
+      "email": null,
+      "phone": null,
+      "position": "کارشناس",
+      "honorablePosition": null,
+      "unit": "فنی",
+      "directManagerId": null,
+      "profileImage": null,
+      "profileZoom": 1,
+      "profilePosX": 0,
+      "profilePosY": 0,
+      "role": "USER",
+      "isFirstLogin": 1,
+      "lastVisit": null,
+      "signatures": "[]",
+      "createdAt": "2026-05-28T10:00:13.194Z"
+    },
+    {
+      "id": "user-003",
+      "username": "user2",
+      "password": "1234",
+      "fullName": "فاطمه محمدی",
+      "personnelCode": "10003",
+      "gender": "FEMALE",
+      "email": null,
+      "phone": null,
+      "position": "مدیر واحد",
+      "honorablePosition": null,
+      "unit": "بازرگانی",
+      "directManagerId": null,
+      "profileImage": null,
+      "profileZoom": 1,
+      "profilePosX": 0,
+      "profilePosY": 0,
+      "role": "USER",
+      "isFirstLogin": 1,
+      "lastVisit": null,
+      "signatures": "[]",
+      "createdAt": "2026-05-28T10:00:13.194Z"
+    },
+    {
+      "id": "user-004",
+      "username": "user3",
+      "password": "1234",
+      "fullName": "محمد رضایی",
+      "personnelCode": "10004",
+      "gender": "MALE",
+      "email": null,
+      "phone": null,
+      "position": "کارشناس",
+      "honorablePosition": null,
+      "unit": "مالی",
+      "directManagerId": null,
+      "profileImage": null,
+      "profileZoom": 1,
+      "profilePosX": 0,
+      "profilePosY": 0,
+      "role": "USER",
+      "isFirstLogin": 1,
+      "lastVisit": null,
+      "signatures": "[]",
+      "createdAt": "2026-05-28T10:00:13.194Z"
+    }
+  ],
+  "tasks": [],
+  "messages": [],
+  "letters": [],
+  "drafts": [
+    {
+      "id": "wz8nt77uc",
+      "senderId": "admin-001",
+      "senderName": "مدیر سیستم",
+      "recipientId": "user-002",
+      "ccIds": "[\"admin-001\",\"user-004\"]",
+      "bccIds": "[\"user-003\"]",
+      "customRecipient": null,
+      "letterheadId": "6ohor2qq7",
+      "subject": "مکاتبات اداری",
+      "content": "<div>چند مشکل وجود دارد که باید آن ها را رفع کنیم:</div><div><br></div><div>1-فقط در <span style=\"font-size: 13pt;\"><span style=\"font-size: 14pt;\"><span style=\"font-size: 13pt;\"><span style=\"font-size: 12pt;\"><span style=\"font-size: 13pt;\"><span style=\"font-size: 14pt; font-family: Vazirmatn; direction: rtl; text-align: right; color: rgb(29, 78, 216); background-color: rgb(251, 207, 232);\" dir=\"rtl\">صفحه </span></span></span></span></span></span>اول در پیوستگی میان دو صفحه 1 و 2 مشکلی وجود دارد، چند خط انتهایی از صفحه 1 در ابتدای صفحه 2 تکرار شده است ولی بقیه صفحات به خوبی و درستی پیوستگی رعایت شده لطفا فقط مشکل صفحه اول را حل کن و به پیوستگی بقیه صفحات دست نزن.&nbsp;</div><div>این مشکل میتواند علت های مختلفی مانند محاسبه پارامتر فضای مقدمه که در پنل \"تنظیمات نامه\" قابل تنظیم است باشد و یا علت های دیگری داشته باشد که باید همه را بررسی کنی.</div><div>2-مشکل تعداد صفحات در چاپ و ذخیره PDF درست شد و حالا به تعداد صفحات نامه در خروجی چاپ هم صفحه داریم، ولی همه صفحات سفید هستند!</div><div>باید از هر صفحه یه رندر با کیفیت از تصویر آن صفحه تولید شود و در کنار هم گذاشته شود و یک پکیج از صفحات را آماده برای چاپ کنیم و باید حتما مطمئن شویم که تصویر درست و صحیح از هر صفحه نامه در خروجی چاپ قرار گرفته باشد.این مورد را باید آنقدر تست کنیم تا مطمئن شویم خروجی صحیح است.</div><div>3-همچنین میخام وقتی در صفحه نگارش یا ویرایش نامه هستیم و به پایین صفحه حرکت میکنیم ، نوار ابزار نگارش نامه دقیقا زمانی که به لبه هدر اصلی صفحه رسید فریز شود و نه زودتر.الان وقتی به پایین صفحه حرکت میکنیم ،نوار ابزار ویرایش با یک فاصله زیادی از لبه هدر صفحه فریز میشود و بین لبه بالایی نوار ابزار و لبه پایینی هدر اصلی فاصله نسبتا زیادی وجود دارد و میخام دقیقا با&nbsp; هم اورلب باشند.&nbsp;</div><div>4-نوار ابزار ویرایش حالت شیشه ای دارد و وقتی هنگام اسکرول صفحه ، بر روی صفحه نگارش که سفید رنگ است&nbsp; قرار میگیرد،آیتم و ابزار های موجود در نوار به وضوح معلوم نیستند ، برای حل مشکل باید این نوار از حالت شیشه ای خارج شود و یک استایل زیبا به خود بگیرد.</div><div><br></div><div>بسیار دقت کن که در طی اصلاح این 4 مورد باگ ، اصلا هیچ چیزی از پروژه که الان وجود دارد و مهم است را حذف نکنی.</div><div>آن قدر تست کن تا همه موارد به طور کامل برطرف شده باشد .</div><div><br></div><div>برای این کار من یک تودولیست پیشنهادی دارم:</div><div>5 Tasks</div><div>Fix #1: Repetition between page 1 and page 2 - investigate header/intro space calc &amp; fix only page-1→page-2 transition</div><div>Fix #2: Print/PDF shows blank pages - render each page as a high-quality image (canvas) and combine for print</div><div>Fix #3: Editor toolbar should freeze exactly at the bottom of main header (no gap)</div><div>Fix #4: Toolbar should not be glass/transparent - replace with solid styled look</div><div>Test all fixes thoroughly with sample text</div><div><br></div><div>این هم مربوط به همان تودولیست بالا میباشد ولی با جزییات بیشتر و نحوه انجام آنها :</div><div><br></div><div>Verify pagination rewrite compiles (DONE - no errors)</div><div>Install html2canvas library</div><div>Replace handlePrint to use html2canvas image rendering</div><div>Audit pagination logic for any remaining duplication risk on page 1→2</div><div>End-to-end test: login, create draft, paste 40-line Persian, verify preview pages</div><div>End-to-end test: print preview, verify all pages contain content not blank</div><div>Manual scroll test: verify toolbar zero gap with main header &amp; solid style</div><div><div>ماهیت مدل: جستجوی فراگیر با محدودیت (Constrained Combination Generation)</div><div>این مدل از خانواده الگوریتم‌های تولید ترکیب با قید (Constraint Satisfaction) است. به طور خاص، شبیه به حل مسئله «زیرمجموعه با مجموع در بازه» (Subset Sum with interval) با دو قید اضافی است:</div><div><br></div><div>حداکثر تعداد اعضا (max_pieces)</div><div><br></div><div>موجودی محدود برای هر عضو (inventory)</div><div><br></div><div>اما بر خلاف زیرمجموعه معمولی که هر عضو حداکثر یک بار ظاهر می‌شود، در اینجا هر عضو (هر عرض) می‌تواند چندین بار (تا سقف موجودی یا محدودیت مجموع) در یک ترکیب تکرار شود. به همین دلیل به آن مسئله ترکیب با تکرار (Combination with repetition) نیز گفته می‌شود.</div><div><br></div><div>جزییات روش پیاده‌سازی&nbsp;</div><div>تابع findAllCombinationsGivenItems ورودی‌های زیر را می‌گیرد:</div><div><br></div><div>items: آرایه‌ای از اشیاء شامل width و inventory</div><div><br></div><div>lowerLimitLocal و upperLimitLocal: محدوده مجاز برای مجموع عرض ترکیب</div><div><br></div><div>maxPiecesLocal: حداکثر تعداد قطعات در ترکیب</div><div><br></div><div>timeoutSecondsLocal: زمان مجاز اجرا</div><div><br></div><div>و خروجی آن یک Set از ترکیب‌های معتبر (به صورت JSON رشته) است.</div><div><br></div><div>الگوریتم داخلی (DFS با هرس)</div><div>javascript</div><div>function dfs(idx, counts, current_sum, current_count)</div><div>شاخص (idx): نشان‌دهنده این است که در حال بررسی کدام نوع عرض هستیم (آیتم‌ها از بزرگ به کوچک مرتب شده‌اند).</div><div><br></div><div>counts: تعداد دفعات انتخاب هر آیتم تا این مرحله.</div><div><br></div><div>current_sum: مجموع عرض‌های انتخاب شده تا الان.</div><div><br></div><div>current_count: تعداد کل قطعات انتخاب شده تا الان.</div><div><br></div><div>هرس‌های اعمال شده (برای کاهش فضای جستجو):</div><div>هرس بر اساس مجموع:</div><div><br></div><div>اگر current_sum &gt; upperLimitLocal =&gt; برگرد (غیرمجاز)</div><div><br></div><div>هرس بر اساس تعداد قطعات:</div><div><br></div><div>اگر current_count &gt; maxPiecesLocal =&gt; برگرد</div><div><br></div><div>هرس آینده‌نگر (Forward checking):</div><div><br></div><div>max_cnt = حداقل حداکثر تعداد مجاز برای آیتم جاری با توجه به باقیمانده مجموع و باقیمانده تعداد قطعه.</div><div><br></div><div>سپس حلقه for (var cnt = cnt_start; cnt &lt;= max_cnt; cnt++)</div><div><br></div><div>قبل از فراخوانی بازگشتی، بررسی می‌کند که آیا با انتخاب این تعداد، باز هم می‌توان به محدوده پایین رسید یا نه:</div><div><br></div><div>need_pieces = max(0, min_count - new_count)</div><div><br></div><div>min_possible_final = new_sum + need_pieces * min_w</div><div><br></div><div>اگر min_possible_final &gt; upperLimitLocal =&gt; break (حتی با کمترین عرض ممکن، ازحد بالایی بالاتر می‌رویم)</div><div><br></div><div>همچنین بررسی می‌کند که آیا با حداکثر تعداد مجاز باقیمانده می‌توان به محدوده پایین رسید:</div><div><br></div><div>remaining_allowed = max_count - new_count</div><div><br></div><div>max_possible_final = new_sum + remaining_allowed * max_w</div><div><br></div><div>اگر max_possible_final &lt; lowerLimitLocal =&gt; continue (حتی با بزرگترین عرض ممکن هم به حد پایین نمی‌رسیم)</div><div><br></div><div>هرس بر اساس موجودی صفر (اختیاری):</div><div><br></div><div>اگر skip_zero_inventory فعال باشد، آیتم‌هایی با موجودی صفر اصلاً وارد حلقه نمی‌شوند (cnt_start = cnt_end = 0).</div><div><br></div><div>&nbsp;مدل از نظر تئوری به چه معروف است؟</div><div>این مدل معادل مسئله بسته‌بندی (Bin Packing) در حالت تک‌بعدی با محدودیت تعداد آیتم و موجودی است، اما از آنجا که ما به دنبال همه ترکیب‌های ممکن (نه فقط بهترین) هستیم، از روش تولید سیستماتیک ترکیب‌ها (Systematic Combination Generation) استفاده کرده‌ایم.</div><div><br></div><div>در ادبیات بهینه‌سازی، روش مشابهی با نام الگوریتم جستجوی عقبگرد با هرس مبتنی بر کران (Branch and Bound) شناخته می‌شود. تفاوت آن با Branch and Bound کلاسیک در این است که ما همه جواب‌ها را نگه می‌داریم و سپس مرتب می‌کنیم، در حالی که Branch and Bound معمولاً فقط بهترین جواب را حفظ می‌کند.</div><div><br></div><div>&nbsp;چرا این مدل برای مسئله ما مناسب است؟</div><div>تضمین یافتن همه ترکیب‌های ممکن (تا محدودیت زمان و حافظه) – برای مسئله‌ای که ابعاد آن کوچک است (تعداد عرض‌ها مثلاً کمتر از ۲۰، و max_pieces حدود ۱۲) کاملاً عملی است.</div><div><br></div><div>انعطاف در تعریف اولویت‌ها – بعداً با sortCriteria می‌توانیم ترکیب‌ها را بر اساس هر معیاری (repeat, total, ...) مرتب کنیم.</div><div><br></div><div>قابلیت افزودن قیدهای جدید – به راحتی می‌توان هرس‌های بیشتری اضافه کرد.</div><div><br></div><div>&nbsp;محدودیت مدل فعلی</div><div>با افزایش تعداد عرض‌ها (مثلاً بیش از ۳۰ نوع) یا افزایش max_pieces (مثلاً ۲۰ به بالا)، تعداد حالت‌ها به صورت نمایی رشد می‌کند و حتی با هرس هم عملاً غیرقابل اجرا می‌شود.</div></div><div><br></div>",
+      "timestamp": "2026-05-28T10:00:40.390Z",
+      "createdAt": "2026-05-28T10:00:40.390Z",
+      "lastModified": "2026-05-28T11:01:23.251Z",
+      "sentAt": null,
+      "status": "DRAFT",
+      "pageSize": "A4",
+      "orientation": "PORTRAIT",
+      "margins": "{\"top\":35,\"bottom\":20,\"left\":20,\"right\":20}",
+      "headerCoords": "{\"x\":10,\"y\":15}",
+      "headerColor": "#000000",
+      "attachments": "[]",
+      "sigSize": "{\"w\":60,\"h\":50}",
+      "signatureId": null,
+      "signatureImage": null,
+      "lineHeight": 2,
+      "recipientColor": "#000000",
+      "recipientFontSize": 13,
+      "senderColor": "#000000",
+      "senderFontSize": 12,
+      "firstPageHeaderH": 1
+    },
+    {
+      "id": "la8ez6ov3",
+      "senderId": "admin-001",
+      "senderName": "مدیر سیستم",
+      "recipientId": null,
+      "ccIds": "[]",
+      "bccIds": "[]",
+      "customRecipient": null,
+      "letterheadId": "6ohor2qq7",
+      "subject": "ایجاد پیش‌نویس",
+      "content": "<div>آمریکا به عراقچی ویزا نداد پاسخ آن توقف مذاکره است</div><div>سرویس سیاسی-</div><div>در حالی که توافق ایران و آمریکا در صدر اخبار قرار دارد و رسانه‌‌ها مشغول تحلیل مفاد احتمالی و شرایط آن هستند؛ عدم صدور ویزا برای عراقچی از جانب مقامات ایالات متحده، تناقضی آشکار میان ادعای ترامپ و عملش درخصوص اشتیاق وی برای رسیدن به یک توافق محسوب می‌شود که باید با پاسخ قاطع ایران یعنی «توقف مذاکره» مواجه گردد.&nbsp;</div><div>نزدیک به سه ماه از ماجراجویی مشترک رژیم صهیونی و آمریکا در حمله به ایران می‌گذرد که به ناکامی و شکست ترامپ و نتانیاهو منجر شد.&nbsp;</div><div>دشمن پس از ایستادگی و پاسخ قاطع ایران در ایام جنگ، اقدام نظامی را متوقف کرده و به مذاکره بازگشت تا از طریق توافق با ایران شرایط را به حالت پایدار بازگرداند؛ همین مسئله موجب گمانه‌زنی پیرامون شرایط و مفاد توافق احتمالی آمریکا و ایران در رسانه‌ها و محافل تحلیلی شد.&nbsp;</div><div>ترامپ بارها نمایش «آمادگی برای مذاکره» را بازی کرد و مدعی گفت‌‎وگو برای رسیدن به یک توافق است اما عملکرد وی ناقض ادعا و نمایش اوست. حمله اسرائیل به ایران در جنگ 12 روزه&nbsp;</div><div>با حمایت آمریکا و جنگ رمضان که با همکاری رژیم صهیونی و ترامپ – حین مذاکرات – انجام گرفت، نشان از غیرقابل اعتماد بودن ترامپ و عدم اعتقاد وی به دیپلماسی برای حل مسائل دارد.&nbsp;</div><div>اقدام اخیر آمریکا مبنی بر عدم صدور ویزا برای عراقچی نیز مهر تاییدی بر ادعای طرح شده است؛ اسماعیل بقائی، سخنگوی وزارت امور خارجه روز دوشنبه (4 خرداد 1405) در نشست هفتگی، با اشاره به چالش‌های موجود درخصوص سفر عراقچی به آمریکا گفت: با توجه به مجموع این شرایط این سفر انجام نخواهد شد. ضمن اینکه ما یک مسئله مرتبط با روادید آمریکا را هم با آن مواجه شدیم. بنابراین این سفر منتفی است.&nbsp;</div><div>از لحاظ حقوقی آمریکا نباید مانع ورود مهمانان سازمان ملل شود</div><div>دولت آمریکا از نظر حقوقی نمی‌تواند مانع ورود افراد به مقر سازمان ملل شود؛ با این وجود، چنین اقدامی پیش از این نیز مسبوق به سابقه است.&nbsp;</div><div>بین آمریکا به عنوان کشور میزبان و سازمان ملل متحد به عنوان سازمانی بین‌المللی که مقر آن در نیویورک قرار دارد، موافقتنامه‌ای در سال ۱۹۴۷ امضا شده که بر اساس آن دولت ایالات متحده موظف است به تمام دیپلمات‌های مامور در سازمان ملل ویزای ورود بدهد؛ اما کنگره آمریکا هنگامی که موافقت‌ صورت گرفت به صورت مجزا به تفسیر این موافق‌نامه پرداخت و تصمیمی اتخاذ کرد تا دیپلمات‌های خارجی مغایر با امنیت آمریکا برای ورود به این کشور از این توافق مستثنی شوند.&nbsp;</div><div>از تفسیری که کنگره آمریکا در آن زمان داشت، تعبیرات متفاوتی شد از جمله اینکه درباره پاره‌ای از کشور‌ها به دیپلمات‌های آن‌ها اجازه نمی‌دهند که بیشتر از ۲۰ مایل از ساختمان مقر سازمان ملل متحد در نیویورک دور شوند؛ ولی دولت آمریکا از تصمیم قدیمی کنگره پا را فراتر گذاشته و با ارائه قواعدی از ورود دیپلمات‌ها به خاک آمریکا خودداری کرد.&nbsp;</div><div>به عنوان مثال، دولت ریگان در سال ۱۹۸۸ مانع ورود یاسر عرفات به آمریکا در ۱۹۸۸ شد؛ سال 1393 نیز حمید ابوطالبی که از طرف ایران به سازمان ملل مامور شد با مخالفت دولت اوباما امکان ورود پیدا نکرد و پس از پیگیری‌های بسیار در نهایت به محل ماموریت خود رفت.&nbsp;</div><div>علی ایحال، تناقض‌گویی ترامپ- در عمل و گفتار- درخصوص توافق احتمالی با ایران موجب انتقاد گسترده مقامات و چهره‌های آمریکایی به دولت او شده است.&nbsp;</div><div>ترامپ: برجام فاجعه بود&nbsp;</div><div>ولی مخالفان توافق احمق هستند</div><div>دونالد ترامپ روز دوشنبه در صفحه شخصی خود نوشت: به همه‌ «دموکرات‌های احمق»، به‌اصطلاح جمهوری‌خواهان و نادان‌هایی می‌خندم که هیچ چیز درباره‌ توافق احتمالی که دارم با ایران می‌بندم نمی‌دانند، چیزهایی که هنوز حتی مذاکره نشده‌اند.&nbsp;</div><div>وی افزود: آدم‌های ضعیف و ناکارآمدی مثل سناتور شکست‌خورده تام تیلیس (که به‌زودی از دفترش بیرون می‌رود!)، بیل کسیدی که تازه شکست سنگینی در انتخابات مقدماتی خورد، نماینده واقعاً بدِ توماس مسی ـ یک آدم پست که در انتخابات با اختلاف زیاد باخت به یک میهن‌پرست واقعی آمریکایی (که توسط «ترامپ» تأیید شده بود) ـ پس از اینکه بی‌وفایی عظیمی به حزبش (و کشورش!) نشان داد؛ و تقریباً همه دموکرات‌های احمق که کاملاً راه را گم کرده‌اند، مدام از سیاست‌های بد و کاندیداهای بدتر حمایت می‌کنند، اما دائماً هر پیروزی فوق‌العاده‌ای را که من به دست می‌آورم، زیر سؤال می‌برند.</div><div>ترامپ در ادامه این پیام مدعی شد: توافق با ایران یا یک توافق بزرگ و معنادار خواهد بود، یا اصلاً توافقی نخواهد بود. این توافق دقیقاً نقطه مقابل فاجعه‌ برجام خواهد بود که توسط دولت شکست‌خورده اوباما مذاکره شد، که مستقیم‌ترین و آشکارترین مسیر برای دستیابی ایران به سلاح هسته‌ای بود، نه، من چنین توافق‌هایی نمی‌بندم! .</div><div>واشنگتن پست: ترامپ توافق با ایران را مانند <span style=\"background-color: rgb(187, 247, 208);\">خروج از باتلاق می‌داند</span></div><div>روزنامه «واشنگتن پست» در گزارشی به‌قلم «دیوید ایگناتیوس» ستون‌نویس کهنه‌کار این نشریه به تحلیل تلاش اضطراری دولت دونالد ترامپ برای دستیابی به یک توافق <span style=\"background-color: rgb(251, 207, 232);\">صلح با ایران پرداخته است.</span>&nbsp;<span style=\"font-size: 13pt;\">ایگناتیوس در این مقاله نوشت: چارچوب توافقی که واشنگتن به‌دنبال آن است، فاصله فاحشی با شعار «تسلیم بی‌قیدوشرط» ترامپ در آغاز جنگ (28 فوریه) دارد. این معامله فراتر از یک پیروزی، یک مسیر خروج اضطراری برای ترامپ از جنگی است که پیروزی‌ای را نصیب او نساخته است. محورهای اصلی پیش‌نویس شامل بازگشایی فوری و بدون عوارض تنگه هرمز و تعهد ایران به عدم‌ساخت سلاح هسته‌ای به‌ازای آزادسازی اموال بلوکه‌شده و رفع تدریجی تحریم‌هاست، با این حال، جزئیات برنامه هسته‌ای به یک بازه 60روزه موکول شده که بسیار مبهم است؛ چرا که ایران هنوز خروج اورانیوم غنی‌شده از کشور را نپذیرفته است. کاخ سفید امیدوار است با بازگشایی تنگه هرمز، بازار جهانی انرژی فوراً آرام شود. مقامات غربی معتقدند صف طولانی کشتی‌های سرگردان در خلیج‌فارس حامل 150 میلیون بشکه نفت است که ورود آن‌ها قیمت‌ها را می‌شکند؛ ادعایی که تحلیل‌گران مستقل بازار با دیده تردید به سرعتِ محقق شدن آن می‌نگرند.</span></div><div>به اعتقاد این تحلیلگر آمریکایی، ترامپ به‌دنبال انعقاد توافقی با ایران است که او را عملاً از یک باتلاق نظامی و بن‌بست استراتژیک فراری بدهد. همان‌طور که طراحان جنگی پنتاگون اعتراف کرده‌اند، آمریکا توانایی بمباران هر نقطه‌ای را دارد، اما این بمباران‌ها قادر به تغییر محاسبات استراتژیک ایران نیستند.&nbsp;</div><div>رجزخوانی در حال ضعف&nbsp;</div><div>با توجه به گزارش روزنامه واشنگتن پست، توافق برای آمریکا حکم خروج از باتلاق را دارد اما مقامات این کشور در همین حال نیز دست از رجزخوانی برنمی‌دارند؛ «مارکو روبیو»، وزیر امورخارجه آمریکا روز دوشنبه (4 خرداد 1405) با لحنی تهدیدگونه گفت: یا با ایران به یک توافق خوب دست پیدا می‌کنیم، یا ناچار خواهیم شد به شکلی دیگر با این موضوع برخورد کنیم. به هر ترتیب، تناقض رفتاری-گفتاری میان ترامپ و مقامات دولت او یک امر رایج است و این موضوع از عدم صدور ویزا برای عراقچی و ادعای اشتیاق برای توافق با ایران قابل استناد است؛ برای پایان‌دادن به نمایش مضحک ترامپ، تنبیه و تأدیب آمریکا و در پاسخ به عدم صدور ویزا باید توقف مذاکرات اعلام شود تا ضمن حفظ عزت و احترام، شاهد اقدام مشابه در آینده نباشیم.&nbsp;</div>",
+      "timestamp": "2026-05-28T11:03:03.605Z",
+      "createdAt": "2026-05-28T11:03:03.605Z",
+      "lastModified": "2026-05-28T11:20:17.483Z",
+      "sentAt": null,
+      "status": "DRAFT",
+      "pageSize": "A4",
+      "orientation": "PORTRAIT",
+      "margins": "{\"top\":35,\"bottom\":30,\"left\":20,\"right\":20}",
+      "headerCoords": "{\"x\":10,\"y\":15}",
+      "headerColor": "#000000",
+      "attachments": "[]",
+      "sigSize": "{\"w\":60,\"h\":50}",
+      "signatureId": null,
+      "signatureImage": null,
+      "lineHeight": 2,
+      "recipientColor": "#000000",
+      "recipientFontSize": 13,
+      "senderColor": "#000000",
+      "senderFontSize": 12,
+      "firstPageHeaderH": 1
+    },
+    {
+      "id": "yyuqv7l4u",
+      "senderId": "admin-001",
+      "senderName": "مدیر سیستم",
+      "recipientId": null,
+      "ccIds": "[]",
+      "bccIds": "[]",
+      "customRecipient": null,
+      "letterheadId": "6ohor2qq7",
+      "subject": "مکاتبات اداری 2",
+      "content": "<div>آمریکا به عراقچی ویزا نداد پاسخ آن توقف مذاکره است</div><div>سرویس سیاسی-</div><div>در حالی که توافق ایران و آمریکا در صدر اخبار قرار دارد و رسانه‌‌ها مشغول تحلیل مفاد احتمالی و شرایط آن هستند؛ عدم صدور ویزا برای عراقچی از جانب مقامات ایالات متحده، تناقضی آشکار میان ادعای ترامپ و عملش درخصوص اشتیاق وی برای رسیدن به یک توافق محسوب می‌شود که باید با پاسخ قاطع ایران یعنی «توقف مذاکره» مواجه گردد.&nbsp;</div><div>نزدیک به سه ماه از ماجراجویی مشترک رژیم صهیونی و آمریکا در حمله به ایران می‌گذرد که به ناکامی و شکست ترامپ و نتانیاهو منجر شد.&nbsp;</div><div>دشمن پس از ایستادگی و پاسخ قاطع ایران در ایام جنگ، اقدام نظامی را متوقف کرده و به مذاکره بازگشت تا از طریق توافق با ایران شرایط را به حالت پایدار بازگرداند؛ همین مسئله موجب گمانه‌زنی پیرامون شرایط و مفاد توافق احتمالی آمریکا و ایران در رسانه‌ها و محافل تحلیلی شد.&nbsp;</div><div>ترامپ بارها نمایش «آمادگی برای مذاکره» را بازی کرد و مدعی گفت‌‎وگو برای رسیدن به یک توافق است اما عملکرد وی ناقض ادعا و نمایش اوست. حمله اسرائیل به ایران در جنگ 12 روزه&nbsp;</div><div>با حمایت آمریکا و جنگ رمضان که با همکاری رژیم صهیونی و ترامپ – حین مذاکرات – انجام گرفت، نشان از غیرقابل اعتماد بودن ترامپ و عدم اعتقاد وی به دیپلماسی برای حل مسائل دارد.&nbsp;</div><div>اقدام اخیر آمریکا مبنی بر عدم صدور ویزا برای عراقچی نیز مهر تاییدی بر ادعای طرح شده است؛ اسماعیل بقائی، سخنگوی وزارت امور خارجه روز دوشنبه (4 خرداد 1405) در نشست هفتگی، با اشاره به چالش‌های موجود درخصوص سفر عراقچی به آمریکا گفت: با توجه به مجموع این شرایط این سفر انجام نخواهد شد. ضمن اینکه ما یک مسئله مرتبط با روادید آمریکا را هم با آن مواجه شدیم. بنابراین این سفر منتفی است.&nbsp;</div><div>از لحاظ حقوقی آمریکا نباید مانع ورود مهمانان سازمان ملل شود</div><div>دولت آمریکا از نظر حقوقی نمی‌تواند مانع ورود افراد به مقر سازمان ملل شود؛ با این وجود، چنین اقدامی پیش از این نیز مسبوق به سابقه است.&nbsp;</div><div>بین آمریکا به عنوان کشور میزبان و سازمان ملل متحد به عنوان سازمانی بین‌المللی که مقر آن در نیویورک قرار دارد، موافقتنامه‌ای در سال ۱۹۴۷ امضا شده که بر اساس آن دولت ایالات متحده موظف است به تمام دیپلمات‌های مامور در سازمان ملل ویزای ورود بدهد؛ اما کنگره آمریکا هنگامی که موافقت‌ صورت گرفت به صورت مجزا به تفسیر این موافق‌نامه پرداخت و تصمیمی اتخاذ کرد تا دیپلمات‌های خارجی مغایر با امنیت آمریکا برای ورود به این کشور از این توافق مستثنی شوند.&nbsp;</div><div>از تفسیری که کنگره آمریکا در آن زمان داشت، تعبیرات متفاوتی شد از جمله اینکه درباره پاره‌ای از کشور‌ها به دیپلمات‌های آن‌ها اجازه نمی‌دهند که بیشتر از ۲۰ مایل از ساختمان مقر سازمان ملل متحد در نیویورک دور شوند؛ ولی دولت آمریکا از تصمیم قدیمی کنگره پا را فراتر گذاشته و با ارائه قواعدی از ورود دیپلمات‌ها به خاک آمریکا خودداری کرد.&nbsp;</div><div>به عنوان مثال، دولت ریگان در سال ۱۹۸۸ مانع ورود یاسر عرفات به آمریکا در ۱۹۸۸ شد؛ سال 1393 نیز حمید ابوطالبی که از طرف ایران به سازمان ملل مامور شد با مخالفت دولت اوباما امکان ورود پیدا نکرد و پس از پیگیری‌های بسیار در نهایت به محل ماموریت خود رفت.&nbsp;</div><div>علی ایحال، تناقض‌گویی ترامپ- در عمل و گفتار- درخصوص توافق احتمالی با ایران موجب انتقاد گسترده مقامات و چهره‌های آمریکایی به دولت او شده است.&nbsp;</div><div>ترامپ: برجام فاجعه بود&nbsp;</div><div>ولی مخالفان توافق احمق هستند</div><div>دونالد ترامپ روز دوشنبه در صفحه شخصی خود نوشت: به همه‌ «دموکرات‌های احمق»، به‌اصطلاح جمهوری‌خواهان و نادان‌هایی می‌خندم که هیچ چیز درباره‌ توافق احتمالی که دارم با ایران می‌بندم نمی‌دانند، چیزهایی که هنوز حتی مذاکره نشده‌اند.&nbsp;</div><div>وی افزود: آدم‌های ضعیف و ناکارآمدی مثل سناتور شکست‌خورده تام تیلیس (که به‌زودی از دفترش بیرون می‌رود!)، بیل کسیدی که تازه شکست سنگینی در انتخابات مقدماتی خورد، نماینده واقعاً بدِ توماس مسی ـ یک آدم پست که در انتخابات با اختلاف زیاد باخت به یک میهن‌پرست واقعی آمریکایی (که توسط «ترامپ» تأیید شده بود) ـ پس از اینکه بی‌وفایی عظیمی به حزبش (و کشورش!) نشان داد؛ و تقریباً همه دموکرات‌های احمق که کاملاً راه را گم کرده‌اند، مدام از سیاست‌های بد و کاندیداهای بدتر حمایت می‌کنند، اما دائماً هر پیروزی فوق‌العاده‌ای را که من به دست می‌آورم، زیر سؤال می‌برند.</div><div>ترامپ در ادامه این پیام مدعی شد: توافق با ایران یا یک توافق بزرگ و معنادار خواهد بود، یا اصلاً توافقی نخواهد بود. این توافق دقیقاً نقطه مقابل فاجعه‌ برجام خواهد بود که توسط دولت شکست‌خورده اوباما مذاکره شد، که مستقیم‌ترین و آشکارترین مسیر برای دستیابی ایران به سلاح هسته‌ای بود، نه، من چنین توافق‌هایی نمی‌بندم!</div><div>واشنگتن پست: ترامپ توافق با ایران را مانند خروج از باتلاق می‌داند</div><div>روزنامه «واشنگتن پست» در گزارشی به‌قلم «دیوید ایگناتیوس» ستون‌نویس کهنه‌کار این نشریه به تحلیل تلاش اضطراری دولت دونالد ترامپ برای دستیابی به یک توافق صلح با ایران پرداخته است.&nbsp;</div><div>ایگناتیوس در این مقاله نوشت: چارچوب توافقی که واشنگتن به‌دنبال آن است، فاصله فاحشی با شعار «تسلیم بی‌قیدوشرط» ترامپ در آغاز جنگ (28 فوریه) دارد. این معامله فراتر از یک پیروزی، یک مسیر خروج اضطراری برای ترامپ از جنگی است که پیروزی‌ای را نصیب او نساخته است. محورهای اصلی پیش‌نویس شامل بازگشایی فوری و بدون عوارض تنگه هرمز و تعهد ایران به عدم‌ساخت سلاح هسته‌ای به‌ازای آزادسازی اموال بلوکه‌شده و رفع تدریجی تحریم‌هاست، با این حال، جزئیات برنامه هسته‌ای به یک بازه 60روزه موکول شده که بسیار مبهم است؛ چرا که ایران هنوز خروج اورانیوم غنی‌شده از کشور را نپذیرفته است. کاخ سفید امیدوار است با بازگشایی تنگه هرمز، بازار جهانی انرژی فوراً آرام شود. مقامات غربی معتقدند صف طولانی کشتی‌های سرگردان در خلیج‌فارس حامل 150 میلیون بشکه نفت است که ورود آن‌ها قیمت‌ها را می‌شکند؛ ادعایی که تحلیل‌گران مستقل بازار با دیده تردید به سرعتِ محقق شدن آن می‌نگرند.</div><div>به اعتقاد این تحلیلگر آمریکایی، ترامپ به‌دنبال انعقاد توافقی با ایران است که او را عملاً از یک باتلاق نظامی و بن‌بست استراتژیک فراری بدهد. همان‌طور که طراحان جنگی پنتاگون اعتراف کرده‌اند، آمریکا توانایی بمباران هر نقطه‌ای را دارد، اما این بمباران‌ها قادر به تغییر محاسبات استراتژیک ایران نیستند.&nbsp;</div><div>رجزخوانی در حال ضعف&nbsp;</div><div>با توجه به گزارش روزنامه واشنگتن پست، توافق برای آمریکا حکم خروج از باتلاق را دارد اما مقامات این کشور در همین حال نیز دست از رجزخوانی برنمی‌دارند؛ «مارکو روبیو»، وزیر امورخارجه آمریکا روز دوشنبه (4 خرداد 1405) با لحنی تهدیدگونه گفت: یا با ایران به یک توافق خوب دست پیدا می‌کنیم، یا ناچار خواهیم شد به شکلی دیگر با این موضوع برخورد کنیم. به هر ترتیب، تناقض رفتاری-گفتاری میان ترامپ و مقامات دولت او یک امر رایج است و این موضوع از عدم صدور ویزا برای عراقچی و ادعای اشتیاق برای توافق با ایران قابل استناد است؛ برای پایان‌دادن به نمایش مضحک ترامپ، تنبیه و تأدیب آمریکا و در پاسخ به عدم صدور ویزا باید توقف مذاکرات اعلام شود تا ضمن حفظ عزت و احترام، شاهد اقدام مشابه در آینده نباشیم.&nbsp;</div>",
+      "timestamp": "2026-05-28T11:21:00.768Z",
+      "createdAt": "2026-05-28T11:21:00.768Z",
+      "lastModified": "2026-05-31T08:58:42.372Z",
+      "sentAt": null,
+      "status": "DRAFT",
+      "pageSize": "A4",
+      "orientation": "PORTRAIT",
+      "margins": "{\"top\":30,\"bottom\":30,\"left\":20,\"right\":20}",
+      "headerCoords": "{\"x\":10,\"y\":15}",
+      "headerColor": "#000000",
+      "attachments": "[]",
+      "sigSize": "{\"w\":60,\"h\":50}",
+      "signatureId": null,
+      "signatureImage": null,
+      "lineHeight": 2,
+      "recipientColor": "#000000",
+      "recipientFontSize": 13,
+      "senderColor": "#000000",
+      "senderFontSize": 12,
+      "firstPageHeaderH": 30
+    }
+  ],
+  "contact_groups": [],
+  "user_priorities": [],
+  "user_labels": [],
+  "task_label_map": [],
+  "notifications": [],
+  "system_settings": [
+    {
+      "key": "appName",
+      "value": "پن‌تسک"
+    },
+    {
+      "key": "appLogo",
+      "value": ""
+    },
+    {
+      "key": "holidays",
+      "value": "[]"
+    },
+    {
+      "key": "specialOccasions",
+      "value": "[]"
+    },
+    {
+      "key": "sampleProfileImages",
+      "value": "[]"
+    },
+    {
+      "key": "letterheads",
+      "value": "[{\"name\":\"سربرگ جدید\",\"imageUrl\":\"data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAAeAAD/4QN/aHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjYtYzE0NSA3OS4xNjM0OTksIDIwMTgvMDgvMTMtMTY6NDA6MjIgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdFJlZj0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlUmVmIyIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6YmMyNTE3YTUtNzBkYS04YzQ3LWFlOGEtOGQzNGE1YTk3OGVmIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjhEMjk0NzlBOUFBMzExRUI5NDgyQzlBQzYyRUE2QTIxIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjhEMjk0Nzk5OUFBMzExRUI5NDgyQzlBQzYyRUE2QTIxIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCBDQyAyMDE3IChXaW5kb3dzKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOmMxOWZiY2ZlLTU1OWMtNjg0NS1hOTYwLThmNjBlMTAzMDY2MSIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpiYzI1MTdhNS03MGRhLThjNDctYWU4YS04ZDM0YTVhOTc4ZWYiLz4gPC9yZGY6RGVzY3JpcHRpb24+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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQEf67o++Wto9d0ffLW0CQGnLZrL5qj6mWuRdt44dunljH87cAOfM57KZPszmrtNmKvszXyRP6XP67o++WtoEgI/13R98tbTbZ1bTMxXFFnNWq655qYrjGfzQDrAAAAAB8lAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdOnZSc7nrGVicPq1xTMx7KeeqehzJDQcxRltYyt6ucKIr7MzPNHbiaMf8wPo1mzay9qizZpii3biKaaY9kQ2ADmz+Ss5/K3MrejGmuOSfbTV7Ko/M+Y3bdVq7Xar5KrdU01R+WmcJfVaqqaKZrqnCmmJmqZ5oiHy3OXozGbv345Iu3K64/wC6qagaWWAFz/COs3szFWn5mqa67dPbs1zyzNMck0zP5PYs6gfhH/3dr9yv+GV/AAAABVuBrG91bEd44Gsb3VsR3nDxRq/iUbEHFGr+JRsQ5a9tLnv2zPrl49HdwNY3urYjvHA1je6tiO84eKNX8SjYg4o1fxKNiDXtpcbZn1y8eju4Gsb3VsR3jgaxvdWxHecPFGr+JRsQcUav4lGxBr20uNsz65ePR3cDWN7q2I7xwNY3urYjvOHijV/Eo2IOKNX8SjYg17aXG2Z9cvHo7uBrG91bEd44Gsb3VsR3nDxRq/iUbEHFGr+JRsQa9tLjbM+uXj0d3A1je6tiO8cDWN7q2I7zh4o1fxKNiDijV/Eo2INe2lxtmfXLx6O7gaxvdWxHeOBrG91bEd5w8Uav4lGxBxRq/iUbEGvbS42zPrl49HdwNY3urYjvHA1je6tiO84eKNX8SjYg4o1fxKNiDXtpcbZn1y8eju4Gsb3VsR3jgaxvdWxHecPFGr+JRsQcUav4lGxBr20uNsz65ePR3cDWN7q2I7xwNY3urYjvOHijV/Eo2IOKNX8SjYg17aXG2Z9cvHo7uBrG91bEd44Gsb3VsR3nDxRq/iUbEHFGr+JRsQa9tLjbM+uXj0d3A1je6tiO8cDWN7q2I7zh4o1fxKNiDijV/Eo2INe2lxtmfXLx6O7gaxvdWxHeOBrG91bEd5w8Uav4lGxBxRq/iUbEGvbS42zPrl49HdwNY3urYjvHA1je6tiO84OKtWj/AFKNiGJ/FWr+yujYg1raXJtufXLx6JDgaxvdWxHeOBrG91bEd5HcVaz4lOxScVaz4lOxSa1tJNtz65eM8kjwNY3urYjvHA1je6tiO8juKtZ8SnYpOKtZ8SnYpNa2km259cvGeSR4Gsb3VsR3jgaxvdWxHeR3FWs+JTsUnFWs+JTsUmtbSTbc+uXjPJI8DWN7q2I7xwNY3urYjvI7irWfEp2KTirWfEp2KTWtpJtufXLxnkkeBrG91bEd44Gsb3VsR3kbP4r1jxKdiljivWvFp2Keo1raSm3Z1cvGeST4Gsb3VsR3jgaxvdWxHeRnFeteLTsU9RxXrXi07FPUa1tJNuzq2YzySfA1je6tiO8cDWN7q2I7yM4r1rxadinqOK9a8WnYp6jWtpJt2dWzGeST4Gsb3VsR3jgaxvdWxHeRnFeteLTsU9RxXrXi07FPUa1tJNuzq2YzySfA1je6tiO8cDWN7q2I7yM4r1rxadinqOK9a8WnYp6jWtpJt2dWzGeST4Gsb3VsR3jgaxvdWxHeRnFeteLTsU9RxXrXi07FPUa1tJNuzq2YzySfA1je6tiO8cDWN7q2I7yM4r1rxadinqOK9a8WnYp6jWtpJt2dWzGeST4Gsb3VsR3jgaxvdWxHeRnFeteLTsU9RxXrXi07FPUa1tJNuzq2YzySfA1je6tiO8cDWN7q2I7yM4r1rxadinqOK9a8WnYp6jWtpJt2dWzGeST4Gsb3VsR3jgaxvdWxHeRnFeteLTsU9RxXrXi07FPUa1tJNuzq2YzySfA1je6tiO8cDWN7q2I7yM4r1rxadinqOK9a8WnYp6jWtpJt2dWzGeST4Gsb3VsR3jgaxvdexHeRnFeteLTsU9RxXrXi07FPUa1tJNuzq2YzyXTJWL2Xy9Fm9em/VRGEXJjs1TEc3a5ZxdCh8V614tOxT1HFeteLTsU9RrW0k27OrZjPJb9UyN3UMtOWpvzYor5Lk009qqqPlxxjCEHwNY3urYjvIzivWvFp2Keo4r1rxadinqNa2km3Z1bMZ5JPgaxvdWxHeOBrG91bEd5GcV614tOxT1HFeteLTsU9RrW0k27OrZjPJPaV+FrWm5ynN05iq5NMVR2ZpiPtRh708ofFeteLTsU9RxXrXi07FPUa1tJNuzq2YzyXwUPivWvFp2Keo4r1rxadinqNa2km3Z1bMZ5L4KHxXrXi07FPUGtbSTbs6tmM8kaA8z7oAAAAAAAAAAAAAAAAAAMdqGO17hOL0xjDzjMsHBOL12vcxjMsCpxAAAAAAAAGJkmcWBJkAVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG4Bl1AAAAAAAAAAAABjtQx2pE4vTHah5xYOCcXrtSxjLAqAAAAAAAAAAAEzgBM4PMziCszIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADcAy6gAAAAAAAAAMTj7HmcfaAzLACoAAAAAAAAAAAAAAS8gQkgCoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//2Q==\",\"id\":\"6ohor2qq7\"}]"
+    }
+  ],
+  "units": [
+    {
+      "name": "فنی"
+    },
+    {
+      "name": "بازرگانی"
+    },
+    {
+      "name": "مالی"
+    },
+    {
+      "name": "منابع انسانی"
+    },
+    {
+      "name": "مدیریت"
+    },
+    {
+      "name": "فناوری اطلاعات"
+    }
+  ],
+  "positions": [
+    {
+      "name": "کارشناس"
+    },
+    {
+      "name": "کارشناس ارشد"
+    },
+    {
+      "name": "مدیر واحد"
+    },
+    {
+      "name": "معاونت"
+    },
+    {
+      "name": "مدیر عامل"
+    },
+    {
+      "name": "رئیس هیئت مدیره"
+    }
+  ]
+}
